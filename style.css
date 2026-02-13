@@ -1,0 +1,109 @@
+body {
+  background-color: rgb(41, 84, 133);
+  margin: 5;
+  padding: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "content sidebar"
+    "footer footer";
+  grid-template-columns: 4fr 1fr;
+  gap: 30px;
+}
+
+header {
+  grid-area: header;
+  background-color: #002244;
+  color: whitesmoke;
+  text-align: center;
+  padding: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: x-large;
+}
+
+nav {
+  grid-area: nav;
+  background-color: #f4f4f4cc;
+  padding: 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #003366;
+  font-weight: bold;
+}
+
+#content {
+  grid-area: content;
+  padding: 15px;
+}
+
+.event {
+  border: 1px solid #020202;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+
+.color-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.color-swatch {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.color-swatch span {
+  display: block;
+  font-weight: normal;
+  margin-top: 5px;
+  font-size: 0.9em;
+}
+
+.blue-dark {
+  background-color: rgb(0, 34, 68);
+  color: white;
+}
+
+.blue-main {
+  background-color: rgb(41, 84, 133);
+  color: white;
+}
+
+.gray-light {
+  background-color: rgb(244, 244, 244);
+  color: black;
+}
+
+.white {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  border: 1px solid #000;
+}
+
+#sidebar {
+  grid-area: sidebar;
+  padding: 15px;
+  background-color: #f4f4f4cc;
+  border-left: 1px solid #000000;
+  font-size: large;
+}
